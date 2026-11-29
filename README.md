@@ -34,15 +34,15 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 
 ## 版本与下载
 
-**Doula 2.1.0 正式版 · 2026112890**
+**Doula 2.1.1 正式版 · 2026112990**
 
-编译时间 2026-11-29 01:46:56（北京时间）。
+编译时间 2026-11-29 10:16:17（北京时间）。
 
-修复导航透明时首页控件消失，更新播放按钮与评论设置，支持 GIF 保存、新下载提示及默认屏蔽检测更新。
+修复从首页视频点击头像进入博主主页后，底部残留原视频播放时间的问题。
 
-建议搭配本次附带的实测抖音 **41.3.0（410300）**。请在[发行页](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026112890-2.1.0)同时下载 Doula 模块和 410300 抖音原包，安装后在 LSPosed 勾选抖音作用域并完整重启。已安装 410300 的用户可以直接更新模块。410301 仅部分离线适配。
+推荐搭配发行页随附的原版抖音 **41.3.0（410300）**。已安装该抖音版本的用户可直接覆盖更新 Doula。
 
-[完整更新说明](RELEASE-2.1.0.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [Telegram 下载](https://t.me/Doula_LSPosed/4) · [验证记录](VALIDATION.md)
+[正式版](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026112990-2.1.1) · [预览版](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026112991-2.1.1-preview.1) · [完整更新说明](RELEASE-2.1.1.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [Telegram 下载](https://t.me/Doula_LSPosed/4) · [验证记录](VALIDATION.md)
 
 ## 项目速览
 
@@ -124,7 +124,7 @@ flowchart LR
 5. 菜单勾选的是要隐藏的项目，保存后按提示重启。不要清除抖音数据来解决普通加载问题。
 6. 无入口或不生效时，按 [反馈教程](BUG-REPORT.md) 提交具体版本、步骤与日志。桌面缓存维护不能修复框架不支持或作用域错误。
 
-本轮适配路径针对 **40.6.0 / 400601**、**40.7.0 / 400701**、**40.8.0 / 400801** 与 **40.9.0 / 400901**；2.1.0 推荐搭配随附的实测抖音 41.3.0（410300）；40.6–41.2路径仍保留，部分功能及旧版回归仍在继续；不等于任意“最新版”都兼容。Android 11、抖音极速版、TikTok 及其他版本不在当前支持声明中。
+本轮适配路径针对 **40.6.0 / 400601**、**40.7.0 / 400701**、**40.8.0 / 400801** 与 **40.9.0 / 400901**；2.1.1 推荐搭配随附的实测抖音 41.3.0（410300）；40.6–41.2路径仍保留，部分功能及旧版回归仍在继续；不等于任意“最新版”都兼容。Android 11、抖音极速版、TikTok 及其他版本不在当前支持声明中。
 
 
 ## 截图、验证与反馈
