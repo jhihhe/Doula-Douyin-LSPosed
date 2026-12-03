@@ -23,7 +23,7 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 [![Android](https://img.shields.io/badge/Android-13%2B-3DDC84?logo=android&logoColor=white)](#安装与使用)
 [![Architecture](https://img.shields.io/badge/架构-ARM64-4682B4)](#安装与使用)
 [![Xposed API](https://img.shields.io/badge/Xposed%20API-102-7C4DFF)](#安装与使用)
-[![Douyin](https://img.shields.io/badge/抖音-40.6%20%E2%80%93%2041.3-FF4757)](VALIDATION.md)
+[![Douyin](https://img.shields.io/badge/抖音-41.4.0%20%28410401%29-FF4757)](RELEASE-2.2.md)
 [![Feedback](https://img.shields.io/badge/反馈-GitHub%20Issues-24292F?logo=github)](https://github.com/jhihhe/Doula-Douyin-LSPosed/issues)[![Lanzou](https://img.shields.io/badge/历史1.1.4-蓝奏云-0078D4)](https://wwbqb.lanzoul.com/iKpMK4fooaoh)
 
 [Telegram 交流群：@DOULA_LSPOSED](https://t.me/Doula_LSPosed)
@@ -34,15 +34,15 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 
 ## 版本与下载
 
-**Doula 2.1.1 正式版 · 2026112990**
+**Doula 2.2 正式版 · 2026120390**
 
-编译时间 2026-11-29 10:16:17（北京时间）。
+编译时间 2026-12-03 17:37:41（北京时间）。
 
-修复从首页视频点击头像进入博主主页后，底部残留原视频播放时间的问题。
+适配随包的抖音 41.4.0，新装或升级后的首次打开统一套用 2.1.1 默认设置，更新合集沉浸播放、图片评论长按菜单、发布信息字号和侧栏布局。
 
-推荐搭配发行页随附的原版抖音 **41.3.0（410300）**。已安装该抖音版本的用户可直接覆盖更新 Doula。
+**必须搭配本次发行附带的原版抖音 41.4.0（410401）APK 使用。** 请从发行页同时下载 Doula 和抖音 APK。在 LSPosed 启用 Doula，勾选抖音作用域后完整重启抖音。
 
-[正式版](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026112990-2.1.1) · [预览版](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026112991-2.1.1-preview.1) · [完整更新说明](RELEASE-2.1.1.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [Telegram 下载](https://t.me/Doula_LSPosed/4) · [验证记录](VALIDATION.md)
+[正式版下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026120390-2.2) · [完整更新说明](RELEASE-2.2.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [验证记录](VALIDATION.md)
 
 ## 项目速览
 
@@ -115,16 +115,16 @@ flowchart LR
 
 ## 安装与使用
 
-需要 Android 13 或更高版本、ARM64 设备，以及支持现代 Xposed API 102 的框架。适配路径包括官方抖音 40.6.0 / 400601、40.7.0 / 400701、40.8.0 / 400801、40.9.0 / 400901、41.0.0、41.1.0、41.2.0 和 41.3.0；不同版本的功能验证范围请查看 [验证记录](VALIDATION.md)。
+需要 Android 13 或更高版本、ARM64 设备，以及支持现代 Xposed API 102 的框架。**Doula 2.2 必须搭配发行页附带的抖音 41.4.0（410401）APK。**
 
 1. 使用支持现代 Xposed API 102 的框架；环境要求 Android 13+ / ARM64。
-2. 安装 Releases 中明确对应目标抖音版本的 APK。官方包名 `io.github.jhihhe.doula`，抖音目标包名 `com.ss.android.ugc.aweme`。
+2. 安装 2.2 发行页附带的 Doula 和抖音 APK。官方包名 `io.github.jhihhe.doula`，抖音目标包名 `com.ss.android.ugc.aweme`。
 3. 在 LSPosed 启用 Doula 并勾选抖音作用域。
 4. 强制停止抖音后重新打开，长按视频或照片，在弹出菜单中选择「Doula 设置」；也可使用已配置的模块手势入口。
 5. 菜单勾选的是要隐藏的项目，保存后按提示重启。不要清除抖音数据来解决普通加载问题。
 6. 无入口或不生效时，按 [反馈教程](BUG-REPORT.md) 提交具体版本、步骤与日志。桌面缓存维护不能修复框架不支持或作用域错误。
 
-本轮适配路径针对 **40.6.0 / 400601**、**40.7.0 / 400701**、**40.8.0 / 400801** 与 **40.9.0 / 400901**；2.1.1 推荐搭配随附的实测抖音 41.3.0（410300）；40.6–41.2路径仍保留，部分功能及旧版回归仍在继续；不等于任意“最新版”都兼容。Android 11、抖音极速版、TikTok 及其他版本不在当前支持声明中。
+2.1.1 及更早的发行附件与验证范围可在历史发行页查看。Android 11、抖音极速版和 TikTok 不在 2.2 的支持范围内。
 
 
 ## 截图、验证与反馈
