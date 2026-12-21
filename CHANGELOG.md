@@ -1,10 +1,16 @@
 # Doula 更新日志
 
+## 3.0.1 正式版
+
+修复底部标签勾选隐藏后仍出现在右侧的问题。可直接从 3.0 或 3.0-preview.1 覆盖升级，保留设置，安装后重启抖音。
+
+[正式版下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122192-3.0.1) · [3.0 系列详细介绍](RELEASE-3.0.1.md)
+
 ## 3.0 正式版
 
 仅适配原版抖音 **41.6.0（410601）**。新增相关搜索隐藏和 GitHub 更新检查，调整合集背景、导航和进度条。免费使用本地礼物与皮肤。全屏沉浸和彩虹文字改为 Pro 年度权益。
 
-[3.0 正式版下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122190-3.0) · [安装、授权与隐私说明](RELEASE-3.0.md)
+3.0 已下架 · [安装、授权与隐私说明](RELEASE-3.0.md)
 
 ## 2.2 正式版
 
