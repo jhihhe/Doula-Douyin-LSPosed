@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" role="img" aria-label="Doula 3.0 分类统计">
+<rect width="900" height="720" rx="30" fill="#141827"/>
+<g font-family="system-ui, PingFang SC, sans-serif" fill="#fcfcff">
+<text x="46" y="68" font-size="38" font-weight="700">Doula 3.0</text>
+<text x="852" text-anchor="end" y="67" font-size="29" fill="#71e6de">11 类 · 122 项</text>
+<path d="M46 99H854" stroke="#394057"/>
+<text x="46" y="142" font-size="25">直播与本地礼物</text><rect x="262" y="124" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="124" width="510" height="18" rx="9" fill="#61dad6"/><text x="852" y="142" font-size="26" text-anchor="end">17</text>
+<text x="46" y="190" font-size="25">消息与隐私</text><rect x="262" y="172" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="172" width="480" height="18" rx="9" fill="#61dad6"/><text x="852" y="190" font-size="26" text-anchor="end">16</text>
+<text x="46" y="238" font-size="25">首页与导航</text><rect x="262" y="220" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="220" width="450" height="18" rx="9" fill="#61dad6"/><text x="852" y="238" font-size="26" text-anchor="end">15</text>
+<text x="46" y="286" font-size="25">媒体工具</text><rect x="262" y="268" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="268" width="390" height="18" rx="9" fill="#61dad6"/><text x="852" y="286" font-size="26" text-anchor="end">13</text>
+<text x="46" y="334" font-size="25">设置与维护</text><rect x="262" y="316" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="316" width="360" height="18" rx="9" fill="#61dad6"/><text x="852" y="334" font-size="26" text-anchor="end">12</text>
+<text x="46" y="382" font-size="25">画面与信息</text><rect x="262" y="364" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="364" width="330" height="18" rx="9" fill="#61dad6"/><text x="852" y="382" font-size="26" text-anchor="end">11</text>
+<text x="46" y="430" font-size="25">控件与手势</text><rect x="262" y="412" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="412" width="330" height="18" rx="9" fill="#61dad6"/><text x="852" y="430" font-size="26" text-anchor="end">11</text>
+<text x="46" y="478" font-size="25">播放与进度</text><rect x="262" y="460" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="460" width="300" height="18" rx="9" fill="#61dad6"/><text x="852" y="478" font-size="26" text-anchor="end">10</text>
+<text x="46" y="526" font-size="25">评论互动</text><rect x="262" y="508" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="508" width="210" height="18" rx="9" fill="#61dad6"/><text x="852" y="526" font-size="26" text-anchor="end">7</text>
+<text x="46" y="574" font-size="25">内容过滤</text><rect x="262" y="556" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="556" width="150" height="18" rx="9" fill="#61dad6"/><text x="852" y="574" font-size="26" text-anchor="end">5</text>
+<text x="46" y="622" font-size="25">赞助与授权</text><rect x="262" y="604" width="510" height="18" rx="9" fill="#30374d"/><rect x="262" y="604" width="150" height="18" rx="9" fill="#fe819f"/><text x="852" y="622" font-size="26" text-anchor="end">5</text>
+<text x="46" y="686" font-size="22" fill="#c1c9db">Pro 仅含全屏沉浸和彩虹文字 · 本地礼物与皮肤免费</text></g></svg>
