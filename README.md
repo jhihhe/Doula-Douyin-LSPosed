@@ -23,7 +23,7 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 [![Android](https://img.shields.io/badge/Android-13%2B-3DDC84?logo=android&logoColor=white)](#安装与使用)
 [![Architecture](https://img.shields.io/badge/架构-ARM64-4682B4)](#安装与使用)
 [![Xposed API](https://img.shields.io/badge/Xposed%20API-102-7C4DFF)](#安装与使用)
-[![Douyin](https://img.shields.io/badge/抖音-41.4.0%20%28410401%29-FF4757)](RELEASE-2.2.md)
+[![Douyin](https://img.shields.io/badge/抖音-41.6.0%20%28410601%29-FF4757)](RELEASE-3.0.md)
 [![Feedback](https://img.shields.io/badge/反馈-GitHub%20Issues-24292F?logo=github)](https://github.com/jhihhe/Doula-Douyin-LSPosed/issues)[![Lanzou](https://img.shields.io/badge/历史1.1.4-蓝奏云-0078D4)](https://wwbqb.lanzoul.com/iKpMK4fooaoh)
 
 [Telegram 交流群：@DOULA_LSPOSED](https://t.me/Doula_LSPosed)
@@ -34,15 +34,13 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 
 ## 版本与下载
 
-**Doula 2.2 正式版 · 2026120390**
+**Doula 3.0 · 2026122190**
 
-编译时间 2026-12-03 17:37:41（北京时间）。
+**仅支持原版抖音 41.6.0（410601）。** 如果还在使用抖音 41.4，请保留 Doula 2.2。核对版本后可同签覆盖升级，重新确认 LSPosed 作用域并重启抖音。
 
-适配随包的抖音 41.4.0，新装或升级后的首次打开统一套用 2.1.1 默认设置，更新合集沉浸播放、图片评论长按菜单、发布信息字号和侧栏布局。
+3.0 新增隐藏相关搜索、合集条透明背景、本地礼物与皮肤预览，以及 GitHub 更新检查。免费功能无需登录。**全屏沉浸和彩虹文字改为 Pro 年度权益。** 本地礼物及皮肤全部免费，仅在本机播放。VIP 与自选金额只支持维护，不含 Pro。购买前请查看[方案、授权与隐私说明](RELEASE-3.0.md)。
 
-**必须搭配本次发行附带的原版抖音 41.4.0（410401）APK 使用。** 请从发行页同时下载 Doula 和抖音 APK。在 LSPosed 启用 Doula，勾选抖音作用域后完整重启抖音。
-
-[正式版下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026120390-2.2) · [完整更新说明](RELEASE-2.2.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [验证记录](VALIDATION.md)
+[正式版下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122190-3.0) · [完整更新说明](RELEASE-3.0.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [历史验证记录](VALIDATION.md)
 
 ## 项目速览
 
@@ -50,7 +48,7 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 <tr>
 <td width="33%"><strong>沉浸播放</strong><br><br>分别调整顶底菜单与视频控件透明度。</td>
 <td width="33%"><strong>内容与操作</strong><br><br>内容过滤、四区域手势及媒体工具。</td>
-<td width="33%"><strong>版本与验证</strong><br><br>适配范围与实测边界以 VALIDATION.md 为准。</td>
+<td width="33%"><strong>版本与验证</strong><br><br>适配范围与实测边界请查看 RELEASE-3.0.md。</td>
 </tr>
 </table>
 
@@ -70,7 +68,7 @@ flowchart LR
 
 ### 全屏控件半透明沉浸播放
 
-2.0新增首页实时视频氛围背景：主体保持原比例，用当前视频的模糊画面铺满留白。关闭后恢复原背景；完整显示短视频选项保持优先。
+3.0 中，全屏沉浸（Pro）使用实时视频氛围背景。主体保持原比例，用当前视频的模糊画面铺满留白。关闭后恢复原背景；完整显示短视频选项保持优先。
 
 顶部菜单、视频控件、底部菜单的透明度分别调节，播放与暂停各有一套设置。**0–100 自由选择：半透明保留必要操作提示，完全透明让画面更干净，暂停时也可以恢复显示。** 状态栏与导航栏另有显示选项，视频保持原始画幅，不强行拉伸横屏内容。
 
@@ -80,13 +78,13 @@ flowchart LR
 
 设置页面使用 70% 快照毛玻璃效果。实验玻璃开关默认关闭，用于控制其他已适配控件；关闭后恢复这些控件的原样。照片和视频长按菜单也调整了背景与明暗模式下的文字、图标和倍速显示。
 
-### 彩虹弹幕
+### 彩虹弹幕（Pro）
 
 让文字弹幕呈现彩虹渐变，保留图片表情原样，不把普通菜单一起染色。**未经三维重排的40.7候选真实显示见下图**；已验证的Compose路径、关闭恢复白色及其他待测后端见[验证记录](VALIDATION.md)。
 
 ### 视频发布时间与发布地
 
-分别选择显示时间、显示发布地，也可启用多彩显示。让内容发布信息更直观；**仅显示视频提供的可读取发布地，缺失时不猜测、不推算创作者实时位置**。这不是查看他人当前位置的工具。
+分别选择显示时间、显示发布地，也可通过 Pro 启用多彩显示。让内容发布信息更直观；**仅显示视频提供的可读取发布地，缺失时不猜测、不推算创作者实时位置**。这不是查看他人当前位置的工具。
 
 ![彩虹弹幕与发布时间发布地 · 候选真机原图](screenshots/update-40.7/11-rainbow-time-place.png)
 
@@ -115,16 +113,16 @@ flowchart LR
 
 ## 安装与使用
 
-需要 Android 13 或更高版本、ARM64 设备，以及支持现代 Xposed API 102 的框架。**Doula 2.2 必须搭配发行页附带的抖音 41.4.0（410401）APK。**
+需要 Android 13 或更高版本、ARM64 设备，以及支持现代 Xposed API 102 的框架。**Doula 3.0 仅适配原版抖音 41.6.0（410601）。**
 
 1. 使用支持现代 Xposed API 102 的框架；环境要求 Android 13+ / ARM64。
-2. 安装 2.2 发行页附带的 Doula 和抖音 APK。官方包名 `io.github.jhihhe.doula`，抖音目标包名 `com.ss.android.ugc.aweme`。
+2. 核对抖音版本后，安装 3.0 发行页的 Doula APK。官方包名 `io.github.jhihhe.doula`，抖音目标包名 `com.ss.android.ugc.aweme`。
 3. 在 LSPosed 启用 Doula 并勾选抖音作用域。
 4. 强制停止抖音后重新打开，长按视频或照片，在弹出菜单中选择「Doula 设置」；也可使用已配置的模块手势入口。
 5. 菜单勾选的是要隐藏的项目，保存后按提示重启。不要清除抖音数据来解决普通加载问题。
 6. 无入口或不生效时，按 [反馈教程](BUG-REPORT.md) 提交具体版本、步骤与日志。桌面缓存维护不能修复框架不支持或作用域错误。
 
-2.1.1 及更早的发行附件与验证范围可在历史发行页查看。Android 11、抖音极速版和 TikTok 不在 2.2 的支持范围内。
+2.2 及更早的发行附件与验证范围可在历史发行页查看。Android 11、抖音极速版和 TikTok 不在 3.0 的支持范围内。
 
 
 ## 截图、验证与反馈
