@@ -23,7 +23,7 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 [![Android](https://img.shields.io/badge/Android-13%2B-3DDC84?logo=android&logoColor=white)](#安装与使用)
 [![Architecture](https://img.shields.io/badge/架构-ARM64-4682B4)](#安装与使用)
 [![Xposed API](https://img.shields.io/badge/Xposed%20API-102-7C4DFF)](#安装与使用)
-[![Douyin](https://img.shields.io/badge/抖音-41.6.0%20%28410601%29-FF4757)](RELEASE-3.0.md)
+[![Douyin](https://img.shields.io/badge/抖音-41.6.0%20%28410601%29-FF4757)](RELEASE-3.0.1.md)
 [![Feedback](https://img.shields.io/badge/反馈-GitHub%20Issues-24292F?logo=github)](https://github.com/jhihhe/Doula-Douyin-LSPosed/issues)[![Lanzou](https://img.shields.io/badge/历史1.1.4-蓝奏云-0078D4)](https://wwbqb.lanzoul.com/iKpMK4fooaoh)
 
 [Telegram 交流群：@DOULA_LSPOSED](https://t.me/Doula_LSPosed)
@@ -34,23 +34,27 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 
 ## 版本与下载
 
-**Doula 3.0 · 2026122190**
+**Doula 3.0.1 · 2026122192**
 
 **仅支持原版抖音 41.6.0（410601）。** 如果还在使用抖音 41.4，请保留 Doula 2.2。核对版本后可同签覆盖升级，重新确认 LSPosed 作用域并重启抖音。
 
-3.0 新增隐藏相关搜索、合集条透明背景、本地礼物与皮肤预览，以及 GitHub 更新检查。免费功能无需登录。**全屏沉浸和彩虹文字改为 Pro 年度权益。** 本地礼物及皮肤全部免费，仅在本机播放。VIP 与自选金额只支持维护，不含 Pro。购买前请查看[方案、授权与隐私说明](RELEASE-3.0.md)。
+**3.0.1 修好了底部标签隐藏。** 之前勾了「朋友」和加号，重启后它们可能只换了位置。现在可以直接覆盖安装，重启抖音，之前的勾选会继续生效。要调整就长按视频，打开「Doula 设置 → 首页与导航 → 底部导航菜单」，勾选要隐藏的项目，至少留一个能打开页面的标签。
 
-[正式版下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122190-3.0) · [完整更新说明](RELEASE-3.0.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [历史验证记录](VALIDATION.md)
+刚从 2.x 升上来？3.0 系列可以隐藏视频下方的相关搜索，保留入口时也能去掉底色。长按直播画面还能在本机预览礼物和皮肤、回放特效，主播不会收到礼物。打开桌面的 Doula 就能检查 GitHub 更新。
 
-[3.0-preview.1 预览版](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122191-3.0-preview.1) 与正式版功能相同，版本码更高，安装后不能直接覆盖降回 3.0。日常使用建议选择正式版。
+免费功能不用登录。**只有全屏沉浸和彩虹文字需要 Pro。** VIP 和自选赞助不含 Pro。先试试免费功能，再看[3.0 系列上手指南、授权和隐私说明](RELEASE-3.0.1.md)。
+
+[正式版下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122192-3.0.1) · [完整更新说明](RELEASE-3.0.1.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [历史验证记录](VALIDATION.md)
+
+[3.0.1-preview.1 预览版](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122193-3.0.1-preview.1) 与正式版功能相同，版本码更高，安装后不能直接覆盖降回 3.0.1。日常使用建议选择正式版。
 
 ## 功能分布
 
-![Doula 3.0 的 11 类功能与操作](doula-3.0-features.svg)
+![Doula 3.0.1 的 11 类功能与操作](doula-3.0.1-features.svg)
 
 按使用场景归类，共 **122 项**，其中有 5 项赞助与授权操作。只有**全屏沉浸**和**彩虹文字**需要 Pro。彩虹文字涵盖文字弹幕、发布时间与发布地。
 
-同一功能的档位、区域和菜单子选项合并统计。以下按用户可见的功能和独立操作列出，实际效果取决于抖音版本、页面和设备。详见[适配与验证范围](RELEASE-3.0.md)。
+同一功能的档位、区域和菜单子选项合并统计。以下按用户可见的功能和独立操作列出，实际效果取决于抖音版本、页面和设备。详见[适配与验证范围](RELEASE-3.0.1.md)。
 
 <details>
 <summary>展开全部 122 项</summary>
@@ -218,7 +222,7 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 <tr>
 <td width="33%"><strong>沉浸播放</strong><br><br>分别调整顶底菜单与视频控件透明度。</td>
 <td width="33%"><strong>内容与操作</strong><br><br>内容过滤、四区域手势及媒体工具。</td>
-<td width="33%"><strong>版本与验证</strong><br><br>适配范围与实测边界请查看 RELEASE-3.0.md。</td>
+<td width="33%"><strong>版本与验证</strong><br><br>适配范围与实测边界请查看 RELEASE-3.0.1.md。</td>
 </tr>
 </table>
 
@@ -238,7 +242,7 @@ flowchart LR
 
 ### 全屏控件半透明沉浸播放
 
-3.0 中，全屏沉浸（Pro）使用实时视频氛围背景。主体保持原比例，用当前视频的模糊画面铺满留白。关闭后恢复原背景；完整显示短视频选项保持优先。
+3.0.1 中，全屏沉浸（Pro）使用实时视频氛围背景。主体保持原比例，用当前视频的模糊画面铺满留白。关闭后恢复原背景；完整显示短视频选项保持优先。
 
 顶部菜单、视频控件、底部菜单的透明度分别调节，播放与暂停各有一套设置。**0–100 自由选择：半透明保留必要操作提示，完全透明让画面更干净，暂停时也可以恢复显示。** 状态栏与导航栏另有显示选项，视频保持原始画幅，不强行拉伸横屏内容。
 
@@ -283,21 +287,21 @@ flowchart LR
 
 ## 安装与使用
 
-需要 Android 13 或更高版本、ARM64 设备，以及支持现代 Xposed API 102 的框架。**Doula 3.0 仅适配原版抖音 41.6.0（410601）。**
+需要 Android 13 或更高版本、ARM64 设备，以及支持现代 Xposed API 102 的框架。**Doula 3.0.1 仅适配原版抖音 41.6.0（410601）。**
 
 1. 使用支持现代 Xposed API 102 的框架；环境要求 Android 13+ / ARM64。
-2. 核对抖音版本后，安装 3.0 发行页的 Doula APK。官方包名 `io.github.jhihhe.doula`，抖音目标包名 `com.ss.android.ugc.aweme`。
+2. 核对抖音版本后，安装 3.0.1 发行页的 Doula APK。官方包名 `io.github.jhihhe.doula`，抖音目标包名 `com.ss.android.ugc.aweme`。
 3. 在 LSPosed 启用 Doula 并勾选抖音作用域。
 4. 强制停止抖音后重新打开，长按视频或照片，在弹出菜单中选择「Doula 设置」；也可使用已配置的模块手势入口。
 5. 菜单勾选的是要隐藏的项目，保存后按提示重启。不要清除抖音数据来解决普通加载问题。
 6. 无入口或不生效时，按 [反馈教程](BUG-REPORT.md) 提交具体版本、步骤与日志。桌面缓存维护不能修复框架不支持或作用域错误。
 
-旧版下载已下架，历次改动可查看[更新日志](CHANGELOG.md)。Android 11、抖音极速版和 TikTok 不在 3.0 的支持范围内。
+旧版下载已下架，历次改动可查看[更新日志](CHANGELOG.md)。Android 11、抖音极速版和 TikTok 不在 3.0.1 的支持范围内。
 
 
 ## 截图、验证与反馈
 
-[新 UI 完整截图集](GALLERY.md) · [3.0 功能清单](#功能分布) · [历史功能清单](FEATURES.md) · [验证范围](VALIDATION.md) · [宣传文案](MARKETING.md)
+[新 UI 完整截图集](GALLERY.md) · [3.0.1 功能清单](#功能分布) · [历史功能清单](FEATURES.md) · [验证范围](VALIDATION.md) · [宣传文案](MARKETING.md)
 
 截图集中的 11 张截图均为历史候选真机原图，来自 rc.3 与 test.21 / .23 / .24 / .26 候选，确切版本见截图集。截图里的选项值不代表默认值，不表示 1.1.4 全部验收。旧图和历史说明保留在 [1.0.x 记录](README-1.0.x.md)。
 
