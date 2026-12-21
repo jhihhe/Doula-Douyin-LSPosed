@@ -42,6 +42,8 @@ Doula 是适用于抖音的 LSPosed 模块，提供沉浸播放、内容过滤�
 
 [正式版下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122190-3.0) · [完整更新说明](RELEASE-3.0.md) · [全部版本](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases) · [历史验证记录](VALIDATION.md)
 
+[3.0-preview.1 预览版](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026122191-3.0-preview.1) 与正式版功能相同，版本码更高，安装后不能直接覆盖降回 3.0。日常使用建议选择正式版。
+
 ## 功能分布
 
 ![Doula 3.0 的 11 类功能与操作](doula-3.0-features.svg)
@@ -290,7 +292,7 @@ flowchart LR
 5. 菜单勾选的是要隐藏的项目，保存后按提示重启。不要清除抖音数据来解决普通加载问题。
 6. 无入口或不生效时，按 [反馈教程](BUG-REPORT.md) 提交具体版本、步骤与日志。桌面缓存维护不能修复框架不支持或作用域错误。
 
-2.2 及更早的发行附件与验证范围可在历史发行页查看。Android 11、抖音极速版和 TikTok 不在 3.0 的支持范围内。
+旧版下载已下架，历次改动可查看[更新日志](CHANGELOG.md)。Android 11、抖音极速版和 TikTok 不在 3.0 的支持范围内。
 
 
 ## 截图、验证与反馈
