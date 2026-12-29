@@ -1,22 +1,24 @@
-<p align="center"><a href="GALLERY.md"><img src="assets/ui/hero.jpg" width="100%" alt="Doula 4.0 · 深色景深菜单与内容过滤"></a></p>
+<p align="center"><a href="GALLERY.md"><img src="assets/ui/hero.jpg" width="100%" alt="Doula 4.1 · 深色景深菜单与内容过滤"></a></p>
 
-<p align="center"><a href="https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/download/2026123190-4.0/Doula-4.0.apk"><img alt="下载 APK" src="assets/badges/down.svg" height="30"></a> <a href="https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/download/2026123190-4.0/Doula-4.0.zip"><img alt="下载 ZIP" src="assets/badges/zip.svg" height="30"></a> <a href="https://t.me/Doula_LSPosed/4"><img alt="Telegram" src="assets/badges/tg.svg" height="30"></a></p>
-<p align="center"><a href="https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/latest"><img alt="Stable  4.0" src="assets/badges/release.svg" height="30"></a> <a href="#安装与升级"><img alt="应用宝  410701" src="assets/badges/douyin.svg" height="30"></a> <a href="#安装与升级"><img alt="Android 13+" src="assets/badges/android.svg" height="30"></a> <a href="#安装与升级"><img alt="ARM64" src="assets/badges/chip.svg" height="30"></a> <a href="#安装与升级"><img alt="API 102" src="assets/badges/layers.svg" height="30"></a></p>
+<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123191-4.1/Doula-4.1.apk"><img alt="下载 APK" src="assets/badges/down.svg" height="30"></a> <a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123191-4.1/Doula-4.1.zip"><img alt="下载 ZIP" src="assets/badges/zip.svg" height="30"></a> <a href="https://t.me/Doula_LSPosed/4"><img alt="Telegram" src="assets/badges/tg.svg" height="30"></a></p>
+<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/latest"><img alt="Stable  4.1" src="assets/badges/release.svg" height="30"></a> <a href="#安装与升级"><img alt="应用宝  410701" src="assets/badges/douyin.svg" height="30"></a> <a href="#安装与升级"><img alt="Android 13+" src="assets/badges/android.svg" height="30"></a> <a href="#安装与升级"><img alt="ARM64" src="assets/badges/chip.svg" height="30"></a> <a href="#安装与升级"><img alt="API 102" src="assets/badges/layers.svg" height="30"></a></p>
 <p align="center"><a href="#rust-核心"><img alt="Rust core" src="assets/badges/rust.svg" height="30"></a> <a href="SHA256SUMS"><img alt="SHA-256" src="assets/badges/shield.svg" height="30"></a> <a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/issues"><img alt="反馈问题" src="assets/badges/help.svg" height="30"></a> <a href="https://github.com/jhihhe"><img alt="@Jhihhe" src="assets/badges/person.svg" height="30"></a></p>
 
-# Doula 4.0 · 全新景深菜单
+# Doula 4.1 · Rust 核心与景深菜单
 
 **仅支持应用宝渠道的抖音 41.7.0（410701）。** 其他渠道即使版本号相同，也不在支持范围内。
 
-长按视频就能调倍速、改手势、筛选推荐内容。4.0 把设置收进 11 张分类卡片，点开后，正在调整的面板浮在前景，下面的分类依然看得见。轻转手机能看到景深变化，边缘光带可以单独关闭。
+Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播放和内容过滤计算。4.1 延续这套核心，重点修复了设置分类经常要点好几次才能打开的问题。
+
+长按视频进入「Doula 设置」，轻点 11 张分类卡片中的任意一张即可调整选项。按住时高光跟随指尖，切换手势标签时滑块跟着移动。收起搜索后，继续从原来的位置浏览。
 
 [界面图鉴](#夜间黑色)　·　[提速预估](#rust-核心)　·　[完整功能](#完整功能)　·　[安装与升级](#安装与升级)　·　[Pro 授权](#doula-pro)　·　[反馈](BUG-REPORT.md)
 
 ## 版本与下载
 
-[**下载 APK**](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/download/2026123190-4.0/Doula-4.0.apk)　·　[ZIP 备用下载](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/download/2026123190-4.0/Doula-4.0.zip)　·　[校验值](SHA256SUMS)　·　[发行说明](https://github.com/Xposed-Modules-Repo/io.github.jhihhe.doula/releases/tag/2026123190-4.0)　·　[Telegram 下载话题](https://t.me/Doula_LSPosed/4)
+[**下载 APK**](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123191-4.1/Doula-4.1.apk)　·　[ZIP 备用下载](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123191-4.1/Doula-4.1.zip)　·　[校验值](SHA256SUMS)　·　[发行说明](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/tag/2026123191-4.1)　·　[Telegram 下载话题](https://t.me/Doula_LSPosed/4)
 
-正式版 `4.0`　·　版本码 `2026123190`　·　Android 13 及以上　·　ARM64　·　LSPosed API 102
+正式版 `4.1`　·　版本码 `2026123191`　·　Android 13 及以上　·　ARM64　·　LSPosed API 102
 
 ## 夜间黑色
 
@@ -34,14 +36,14 @@
 
 ## Rust 核心
 
-**处理四区手势配置，预计能省下约八成时间。** 4.0 用 Rust 直接生成四个区域的手势配置。界面层也做了优化，查找弹窗时会跳过没有资源编号的控件。
+**处理四区手势配置，预计能省下约八成时间。** 4.1 用 Rust 直接生成四个区域的手势配置。界面层也做了优化，查找弹窗时会跳过没有资源编号的控件。
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/doula-4-estimate-mobile.png">
   <img width="100%" src="assets/doula-4-estimate.png" alt="Doula 4.0 开发期单步耗时的乐观预估。301 个模拟节点未命中时，弹窗控件查找耗时减少 98.1%。四区手势配置整理减少 81.5%，设置搜索未命中减少 76.4%，文章过滤规则读取减少 68.2%，购物标签匹配减少 59.2%，单个分享选项解析减少 49.0%，弹幕和菜单选项判断减少 34.3%，画质档位筛选减少 18.6%。">
 </picture>
 
-图中选取表现较好的测试场景。R1 数据来自 Android 隔离测试，Mac 数据来自桌面函数测试。
+图中沿用 4.0 开发期的单步数据，选取表现较好的测试场景。R1 数据来自 Android 隔离测试，Mac 数据来自桌面函数测试。
 
 ## 完整功能
 
@@ -130,7 +132,7 @@
 1. 确认使用应用宝渠道抖音 **41.7.0（410701）**。设备需为 Android 13 及以上的 ARM64 设备，框架需支持现代 Xposed API 102。
 2. 下载并校验 APK。ZIP 解压后得到同一个 APK。同签名可直接覆盖安装，保留原有数据。
 3. 在 LSPosed 中启用 Doula，作用域仅勾选抖音 `com.ss.android.ugc.aweme`。完整重启抖音，从侧栏或长按普通视频进入「Doula 设置」。
-4. 升级后请按当前账号重新勾选已读例外名单。自动续火花默认关闭，首次进入可自行确认是否导入旧设置。
+4. 从 4.0 以前的版本升级，请按当前账号重新勾选已读例外名单。自动续火花默认关闭，首次进入可自行确认是否导入旧设置。
 
 ## Doula Pro
 
