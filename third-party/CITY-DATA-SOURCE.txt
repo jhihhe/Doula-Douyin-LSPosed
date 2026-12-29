@@ -1,0 +1,5 @@
+Administrative-divisions-of-China by modood and contributors
+https://github.com/modood/Administrative-divisions-of-China
+Cities dataset: 2023 statistical divisions. No longer updated upstream.
+License: WTFPL. Original attribution retained.
+Integration maintainer: @Jhihhe

@@ -1,0 +1,21 @@
+{
+  "upstream": "https://github.com/bumptech/glide",
+  "commit": "0ce6a53ee0a5df4441f74f29ef6ebf4d1763d266",
+  "changes": "Only package renamed from com.bumptech.glide.gifencoder to io.github.jhihhe.doula.gif. Original authors/comments preserved.",
+  "files": {
+    "NeuQuant.java": {
+      "source": "https://raw.githubusercontent.com/bumptech/glide/0ce6a53ee0a5df4441f74f29ef6ebf4d1763d266/third_party/gif_encoder/src/main/java/com/bumptech/glide/gifencoder/NeuQuant.java",
+      "upstream_sha256": "d85fc385ad80f6e6f355774bda6778033c95e3d1f5d0d9c07814b37e6577c591",
+      "staged_sha256": "7b8f86c1a909a44baa6319069741ca41e96df93faa34f7d14898a725a7163868"
+    },
+    "LZWEncoder.java": {
+      "source": "https://raw.githubusercontent.com/bumptech/glide/0ce6a53ee0a5df4441f74f29ef6ebf4d1763d266/third_party/gif_encoder/src/main/java/com/bumptech/glide/gifencoder/LZWEncoder.java",
+      "upstream_sha256": "223db85f9f4b15617ce0c625684a1fc56f270bedfdb3ccd419a6ca19ff5a6ea0",
+      "staged_sha256": "be902f7df93516fe71f1036dfe8c189f75ced7b738aaa9cf07d3588596d31950"
+    }
+  },
+  "license": {
+    "source": "https://raw.githubusercontent.com/bumptech/glide/0ce6a53ee0a5df4441f74f29ef6ebf4d1763d266/third_party/gif_encoder/LICENSE",
+    "sha256": "53c374ac74cd80ba7c5b751984b7f3ecfe1648090fa957b405c122c33b8a14c8"
+  }
+}

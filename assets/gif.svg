@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="370" viewBox="0 0 920 370" role="img">
+<title>OPPO 实测，两组 GIF 保存耗时中位数</title>
+<defs><linearGradient id="g"><stop stop-color="#68dcff"/><stop offset="1" stop-color="#bd9dff"/></linearGradient></defs>
+<rect width="920" height="370" rx="26" fill="#10182c"/>
+<g fill="#eef5ff" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="21">
+<text x="36" y="46" font-weight="bold" font-size="26">GIF 保存耗时 · 中位数</text>
+<text x="882" text-anchor="end" y="46" fill="#b9c8e6">OPPO　/　每组 10 次　/　越短越快</text>
+<text x="36" y="97" fill="#dbe4ff">300 × 230　·　64 帧</text><text x="882" y="97" font-size="26" font-weight="bold" text-anchor="end" fill="#8ae6ff">−25.12%</text>
+<text x="36" y="136">Java</text><rect x="113" y="118" width="152.582557008" height="20" rx="10" fill="#7885a9"/><text x="281.582557008" y="136">1640.67 ms</text>
+<text x="36" y="175">Rust</text><rect x="113" y="157" width="114.2578842465" height="20" rx="10" fill="url(#g)"/><text x="243.2578842465" y="175">1228.58 ms</text>
+<text x="36" y="239" fill="#dbe4ff">300 × 300　·　147 帧</text><text x="882" y="239" font-size="26" font-weight="bold" text-anchor="end" fill="#8ae6ff">−28.99%</text>
+<text x="36" y="278">Java</text><rect x="113" y="260" width="588.9692807204999" height="20" rx="10" fill="#7885a9"/><text x="717.9692807204999" y="278">6333.00 ms</text>
+<text x="36" y="317">Rust</text><rect x="113" y="299" width="418.252576197" height="20" rx="10" fill="url(#g)"/><text x="547.252576197" y="317">4497.34 ms</text>
+</g></svg>

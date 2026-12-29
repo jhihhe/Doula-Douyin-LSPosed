@@ -1,0 +1,9 @@
+DouYinLiquidTab (LiquidTab) by upstream contributors
+https://github.com/xzdw01/DouYinLiquidTab/tree/b98d35f566782aa22c8bc8dcac971fa6b09d4337
+GPL-3.0. See LICENSE, NOTICE.md and THIRD_PARTY_ASSETS.md.
+Doula integration by @Jhihhe, 2026-12-29. Doula 4.0.
+Renderer sources and build files in the Doula repository under third-party/liquidtab.
+Modified installer, navigation chrome ownership, configuration, texture discovery,
+margin guard and lifecycle. Original bottom renderer, vector icons and shaders.
+Integrated dependencies include Kotlin stdlib, AndroidX Graphics Shapes and
+Collection, and LSPosed HiddenApiBypass. See Apache-2.0.txt.

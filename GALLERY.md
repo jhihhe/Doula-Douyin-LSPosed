@@ -1,101 +1,65 @@
-# Doula 截图
+# Doula 4.0 · 夜间黑色
 
-## 1.1.3 正式包截图
+[返回首页](README.md)　·　[浏览完整功能](FEATURES.md)
 
-以下为 1.1.3 正式包 `2026103140` 在抖音 40.9.0 设备上的界面截图。深色设置页使用当前界面截图；图片展示具体界面，不代表全部功能、机型或场景均已验收。
+在 OPPO 上使用应用宝渠道抖音 41.7.0（410701）实拍。图中将菜单和卡片分层展示，实际操作时卡片位于菜单内。点击查看大图。
 
-### 深色与浅色设置页
+## 01　11 类设置，一屏看清
 
-![深色设置页](1.1.3-settings-night.png)
+点开卡片逐层调整，也能直接搜索选项。
 
-![浅色设置页](1.1.3-settings-light.png)
+<a href="assets/ui/01-home.jpg"><img src="assets/ui/01-home.jpg" alt="11 类设置，一屏看清 · 点开卡片逐层调整，也能直接搜索选项" width="720"></a>
 
-### 照片与视频长按菜单
+## 02　连播还是暂停，自己选
 
-![深色照片长按菜单](1.1.3-photo-menu-night.png)
+设置长视频提醒，按作者和时段调整倍速。
 
-![浅色菜单](1.1.3-menu-light.png)
+<a href="assets/ui/02-playback.jpg"><img src="assets/ui/02-playback.jpg" alt="连播还是暂停，自己选 · 设置长视频提醒，按作者和时段调整倍速" width="720"></a>
 
-### 下载提示与相关搜索
+## 03　让推荐页更合心意
 
-![顶部下载提示](1.1.3-download-notice.png)
+多选视频类型，再按文案和点赞数筛选。
 
-![相关搜索](1.1.3-related-search.png)
+<a href="assets/ui/03-filters.jpg"><img src="assets/ui/03-filters.jpg" alt="让推荐页更合心意 · 多选视频类型，再按文案和点赞数筛选" width="720"></a>
 
-# Doula 40.7 新 UI 真机截图
+## 04　四个区域，四套手势
 
-2026-10-16 · @Jhih he
+双击下载，长按分享，按顺手的位置安排。
 
-以下均为抖音 40.7.0 / Android 17 / ARM64 上的实际模块界面，保留完整截图。不同页面来自不同开发候选，**不是最终发行版全功能通过证明**。选项值为测试时状态，不代表默认值。
+<a href="assets/ui/04-gestures.jpg"><img src="assets/ui/04-gestures.jpg" alt="四个区域，四套手势 · 双击下载，长按分享，按顺手的位置安排" width="720"></a>
 
-## 半透明控件、彩虹弹幕与发布时间/发布地实景
+## 05　把画面留给视频
 
-Doula `1.1.0-dy40.6-40.7-api102-rc.3` · 抖音 `40.7.0 / 400701`
+保留画面比例，用实时毛玻璃填满留白。
 
-![半透明控件、彩虹弹幕与发布时间/发布地实景](screenshots/update-40.7/11-rainbow-time-place.png)
+<a href="assets/ui/05-video.jpg"><img src="assets/ui/05-video.jpg" alt="把画面留给视频 · 保留画面比例，用实时毛玻璃填满留白" width="720"></a>
 
-## 六类设置主页面 · 浅色
+## 06　时间标签，放得刚好
 
-Doula `1.1.0-native-settings.21` · 抖音 `40.7.0 / 400701`
+拖动滑块，调整播放时间的字号和位置。
 
-![六类设置主页面 · 浅色](screenshots/update-40.7/01-settings-light.png)
+<a href="assets/ui/06-progress.jpg"><img src="assets/ui/06-progress.jpg" alt="时间标签，放得刚好 · 拖动滑块，调整播放时间的字号和位置" width="720"></a>
 
-## 界面与控件展开 · 深色
+## 07　首页只留常用入口
 
-Doula `1.1.0-unified-test.23` · 抖音 `40.7.0 / 400701`
+改标签名称，调导航高度和背景透明度。
 
-![界面与控件展开 · 深色](screenshots/update-40.7/02-settings-dark.png)
+<a href="assets/ui/07-navigation.jpg"><img src="assets/ui/07-navigation.jpg" alt="首页只留常用入口 · 改标签名称，调导航高度和背景透明度" width="720"></a>
 
-## 设置搜索与清空入口
+## 08　礼物特效，先在本机看
 
-Doula `1.1.0-unified-test.23` · 抖音 `40.7.0 / 400701`
+预览礼物与换装效果，不会送达主播。
 
-![设置搜索与清空入口](screenshots/update-40.7/03-search.png)
+<a href="assets/ui/08-live.jpg"><img src="assets/ui/08-live.jpg" alt="礼物特效，先在本机看 · 预览礼物与换装效果，不会送达主播" width="720"></a>
 
-## 顶部标签隐藏列表
+## 09　谁能看到已读，由你选
 
-Doula `1.1.0-unified-test.23` · 抖音 `40.7.0 / 400701`
+分账号设置例外名单，语音和视频来电可静音。
 
-![顶部标签隐藏列表](screenshots/update-40.7/04-hidden-tabs.png)
+<a href="assets/ui/09-messages.jpg"><img src="assets/ui/09-messages.jpg" alt="谁能看到已读，由你选 · 分账号设置例外名单，语音和视频来电可静音" width="720"></a>
 
-## 播放与暂停六项透明度
+## 10　一套配置，一个场景
 
-Doula `1.1.0-unified-test.23` · 抖音 `40.7.0 / 400701`
+深夜切到黑色模式，换机时带走常用设置。
 
-![播放与暂停六项透明度](screenshots/update-40.7/05-opacity.png)
-
-## 浅色界面、彩虹弹幕与导航高度入口
-
-Doula `1.1.0-unified-test.23` · 抖音 `40.7.0 / 400701`
-
-![浅色界面、彩虹弹幕与导航高度入口](screenshots/update-40.7/06-interface-light.png)
-
-## 四区域双击与长按
-
-Doula `1.1.0-unified-test.24` · 抖音 `40.7.0 / 400701`
-
-![四区域双击与长按](screenshots/update-40.7/07-gestures.png)
-
-## 11 类视频过滤
-
-Doula `1.1.0-unified-test.24` · 抖音 `40.7.0 / 400701`
-
-![11 类视频过滤](screenshots/update-40.7/08-video-filter.png)
-
-## 推荐流最低点赞数 · 浅色
-
-Doula `1.1.0-unified-test.26` · 抖音 `40.7.0 / 400701`
-
-![推荐流最低点赞数 · 浅色](screenshots/update-40.7/09-lowlike-light.png)
-
-## 推荐流最低点赞数 · 深色
-
-Doula `1.1.0-unified-test.26` · 抖音 `40.7.0 / 400701`
-
-![推荐流最低点赞数 · 深色](screenshots/update-40.7/10-lowlike-dark.png)
-
-## 历史材料
-
-[1.0.x 历史截图](GALLERY-1.0.x.md)仅用于版本对照，不作为40.7新UI展示。
-
-[截图来源及哈希](screenshots/update-40.7/manifest.json) · [验证范围](VALIDATION.md)
+<a href="assets/ui/10-profiles.jpg"><img src="assets/ui/10-profiles.jpg" alt="一套配置，一个场景 · 深夜切到黑色模式，换机时带走常用设置" width="720"></a>

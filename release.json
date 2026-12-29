@@ -1,7 +1,7 @@
 {
-  "versionName": "3.0.1",
-  "versionCode": 2026122192,
+  "versionName": "4.0",
+  "versionCode": 2026123190,
   "channel": "stable",
-  "supportedHosts": "41.6.0（410601）",
-  "buildTime": "2026-12-21 19:39:43（北京时间）"
+  "supportedHosts": "41.7.0（410701）",
+  "buildTime": "2026-12-29 19:43:20（北京时间）"
 }
