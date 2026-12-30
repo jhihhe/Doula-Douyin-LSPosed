@@ -1,14 +1,16 @@
-<p align="center"><a href="GALLERY.md"><img src="assets/ui/hero.jpg" width="100%" alt="Doula 4.1 · 深色景深菜单与内容过滤"></a></p>
+<p align="center"><a href="GALLERY.md"><img src="assets/ui/hero.jpg" width="100%" alt="Doula 4.2 · 深色景深菜单与内容过滤"></a></p>
 
-<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123191-4.1/Doula-4.1.apk"><img alt="下载 APK" src="assets/badges/down.svg" height="30"></a> <a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123191-4.1/Doula-4.1.zip"><img alt="下载 ZIP" src="assets/badges/zip.svg" height="30"></a> <a href="https://t.me/Doula_LSPosed/4"><img alt="Telegram" src="assets/badges/tg.svg" height="30"></a></p>
-<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/latest"><img alt="Stable  4.1" src="assets/badges/release.svg" height="30"></a> <a href="#安装与升级"><img alt="应用宝  410701" src="assets/badges/douyin.svg" height="30"></a> <a href="#安装与升级"><img alt="Android 13+" src="assets/badges/android.svg" height="30"></a> <a href="#安装与升级"><img alt="ARM64" src="assets/badges/chip.svg" height="30"></a> <a href="#安装与升级"><img alt="API 102" src="assets/badges/layers.svg" height="30"></a></p>
+<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123199-4.2/Doula-4.2.apk"><img alt="下载 APK" src="assets/badges/down.svg" height="30"></a> <a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123199-4.2/Doula-4.2.zip"><img alt="下载 ZIP" src="assets/badges/zip.svg" height="30"></a> <a href="https://t.me/Doula_LSPosed/4"><img alt="Telegram" src="assets/badges/tg.svg" height="30"></a></p>
+<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/latest"><img alt="Stable  4.2" src="assets/badges/release.svg" height="30"></a> <a href="#安装与升级"><img alt="应用宝  410701" src="assets/badges/douyin.svg" height="30"></a> <a href="#安装与升级"><img alt="Android 13+" src="assets/badges/android.svg" height="30"></a> <a href="#安装与升级"><img alt="ARM64" src="assets/badges/chip.svg" height="30"></a> <a href="#安装与升级"><img alt="API 102" src="assets/badges/layers.svg" height="30"></a></p>
 <p align="center"><a href="#rust-核心"><img alt="Rust core" src="assets/badges/rust.svg" height="30"></a> <a href="SHA256SUMS"><img alt="SHA-256" src="assets/badges/shield.svg" height="30"></a> <a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/issues"><img alt="反馈问题" src="assets/badges/help.svg" height="30"></a> <a href="https://github.com/jhihhe"><img alt="@Jhihhe" src="assets/badges/person.svg" height="30"></a></p>
 
-# Doula 4.1 · Rust 核心与景深菜单
+# Doula 4.2 · Rust 核心与景深菜单
 
 **仅支持应用宝渠道的抖音 41.7.0（410701）。** 其他渠道即使版本号相同，也不在支持范围内。
 
-Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播放和内容过滤计算。4.1 延续这套核心，重点修复了设置分类经常要点好几次才能打开的问题。
+4.2 修复了团购页底部的黑带、液态玻璃边缘的矩形阴影，以及三键导航遮挡评论输入栏的问题。最小宽度设为 440 dp 时，侧栏的两个按钮开关也更容易点中了。 [查看详细更新日志](CHANGELOG.md)
+
+Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播放和内容过滤计算。
 
 长按视频进入「Doula 设置」，轻点 11 张分类卡片中的任意一张即可调整选项。按住时高光跟随指尖，切换手势标签时滑块跟着移动。收起搜索后，继续从原来的位置浏览。
 
@@ -16,9 +18,9 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 
 ## 版本与下载
 
-[**下载 APK**](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123191-4.1/Doula-4.1.apk)　·　[ZIP 备用下载](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123191-4.1/Doula-4.1.zip)　·　[校验值](SHA256SUMS)　·　[发行说明](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/tag/2026123191-4.1)　·　[Telegram 下载话题](https://t.me/Doula_LSPosed/4)
+[**下载 APK**](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123199-4.2/Doula-4.2.apk)　·　[ZIP 备用下载](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123199-4.2/Doula-4.2.zip)　·　[校验值](SHA256SUMS)　·　[发行说明](https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/tag/2026123199-4.2)　·　[Telegram 下载话题](https://t.me/Doula_LSPosed/4)
 
-正式版 `4.1`　·　版本码 `2026123191`　·　Android 13 及以上　·　ARM64　·　LSPosed API 102
+正式版 `4.2`　·　版本码 `2026123199`　·　Android 13 及以上　·　ARM64　·　LSPosed API 102
 
 ## 夜间黑色
 
@@ -36,7 +38,7 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 
 ## Rust 核心
 
-**处理四区手势配置，预计能省下约八成时间。** 4.1 用 Rust 直接生成四个区域的手势配置。界面层也做了优化，查找弹窗时会跳过没有资源编号的控件。
+**处理四区手势配置，预计能省下约八成时间。** 4.2 用 Rust 直接生成四个区域的手势配置。界面层也做了优化，查找弹窗时会跳过没有资源编号的控件。
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/doula-4-estimate-mobile.png">

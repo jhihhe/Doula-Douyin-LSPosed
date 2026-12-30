@@ -1,4 +1,4 @@
-# Doula 4.1 · 人工智能分析及使用限制声明
+# Doula 4.2 · 人工智能分析及使用限制声明
 
 维护者 @Jhihhe
 
@@ -10,7 +10,7 @@
 
 上游和第三方组件继续适用各自的许可证，已有权利不受本声明限制。
 
-# Doula 4.1 · AI analysis and usage policy
+# Doula 4.2 · AI analysis and usage policy
 
 Maintained by @Jhihhe
 

@@ -13,4 +13,4 @@
 
 上游：[目录](https://github.com/bumptech/glide/tree/0ce6a53ee0a5df4441f74f29ef6ebf4d1763d266/third_party/gif_encoder)、[LICENSE](https://github.com/bumptech/glide/blob/0ce6a53ee0a5df4441f74f29ef6ebf4d1763d266/third_party/gif_encoder/LICENSE)。
 
-Doula 4.1 另含基于上述实现的 Rust 版本，由 @Jhihhe 维护。上游版权与授权条款保持不变。
+Doula 4.2 另含基于上述实现的 Rust 版本，由 @Jhihhe 维护。上游版权与授权条款保持不变。
