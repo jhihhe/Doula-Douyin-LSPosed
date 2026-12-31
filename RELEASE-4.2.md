@@ -46,6 +46,9 @@
 
 配置迁移只包含支持的播放、外观和规则，不含授权和私信。分享前请检查作者名单和关键词。使用授权服务时请妥善保存激活码，不要在公开反馈中提供订单号、设备标识或私人内容。
 
-[使用与反馈](https://github.com/jhihhe/Doula-Douyin-LSPosed/blob/main/BUG-REPORT.md) · [组件来源与许可](https://github.com/jhihhe/Doula-Douyin-LSPosed/blob/main/NOTICES.md)
+<p>
+<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/blob/main/BUG-REPORT.md"><img src="assets/actions/feedback.svg" alt="使用与反馈"></a>
+<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/blob/main/NOTICES.md"><img src="assets/actions/sources.svg" alt="组件来源与许可"></a>
+</p>
 
 维护 @Jhihhe

@@ -29,7 +29,11 @@
 
 本次修复在发布前用测试包分项验证。R1 检查了两种团购底栏、半屏与全屏评论、键盘收放以及切回手势导航。OPPO 在最小宽度 440 dp 下对两个开关各操作 6 次，12 次均生效。两台设备都在商城浅色背景下复核了液态玻璃边缘。
 
-[下载与升级说明](RELEASE-4.2.md) · [界面图鉴](GALLERY.md) · [开源组件](NOTICES.md)
+<p>
+<a href="RELEASE-4.2.md"><img src="assets/actions/upgrades.svg" alt="下载与升级说明"></a>
+<a href="GALLERY.md"><img src="assets/actions/gallery.svg" alt="界面图鉴"></a>
+<a href="NOTICES.md"><img src="assets/actions/open-source.svg" alt="开源组件"></a>
+</p>
 
 ## 4.1　·　2026 年 12 月 29 日
 
@@ -44,7 +48,11 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 
 在同一台 OPPO 上模拟轻点，每次按住 90 毫秒、向下移动 4 像素。4.0 的 11 个分类均未打开，4.1 的 11 个分类均一次打开。原地轻点同样全部通过。
 
-[当前下载与升级说明](RELEASE-4.2.md) · [界面图鉴](GALLERY.md) · [开源组件](NOTICES.md)
+<p>
+<a href="RELEASE-4.2.md"><img src="assets/actions/latest.svg" alt="当前下载与升级说明"></a>
+<a href="GALLERY.md"><img src="assets/actions/gallery.svg" alt="界面图鉴"></a>
+<a href="NOTICES.md"><img src="assets/actions/open-source.svg" alt="开源组件"></a>
+</p>
 
 ## 4.0　·　2026 年 12 月 29 日
 
@@ -57,4 +65,8 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 - 已读例外名单按账号隔离。旧名单需要重新勾选，原有续火花设置由用户确认后导入。
 - 正式包精简原生库符号、处理第一方代码混淆，并随包提供中英文使用限制声明。
 
-[当前下载与升级说明](RELEASE-4.2.md) · [界面图鉴](GALLERY.md) · [开源组件](NOTICES.md)
+<p>
+<a href="RELEASE-4.2.md"><img src="assets/actions/latest.svg" alt="当前下载与升级说明"></a>
+<a href="GALLERY.md"><img src="assets/actions/gallery.svg" alt="界面图鉴"></a>
+<a href="NOTICES.md"><img src="assets/actions/open-source.svg" alt="开源组件"></a>
+</p>

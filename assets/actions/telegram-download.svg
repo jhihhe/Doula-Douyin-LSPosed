@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="44" viewBox="0 0 133 44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<title>Telegram 下载</title>
+<defs><linearGradient id="bg" x2="1" y2=".72"><stop stop-color="#A4E1FF"/><stop offset="1" stop-color="#83D6FF"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="130" height="41" rx="12" fill="url(#bg)" stroke="#C2E9FF"/>
+<g transform="translate(9 12.0) scale(0.8333)"><path d="M2 11l20-8-4 18-7-6-4 3v-5zM7 13l10-6-6 8" fill="none" stroke="#0B1630" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="78.0" y="27.2" fill="#0B1630" font-size="14" font-weight="650" text-anchor="middle" >Telegram 下载</text>
+</svg>

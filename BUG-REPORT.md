@@ -72,7 +72,9 @@ Doula 包名为 `io.github.jhihhe.doula`。4.2 仅支持应用宝渠道的抖音
 
 ## 第五步：提交 GitHub Issue
 
-1. 打开 [Doula 问题反馈页面](https://github.com/jhihhe/Doula-Douyin-LSPosed/issues)，登录自己的 GitHub 账号。
+<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/issues"><img src="assets/actions/issues.svg" alt="Doula 问题反馈页面"></a>
+
+1. 打开 Doula 问题反馈页面，登录自己的 GitHub 账号。
 2. 先查看是否有相同问题。已有帖子时，可以补充自己的版本和结果。
 3. 点击 **New issue / 新建议题**。如有 Bug 表单，选择 Bug 反馈；否则新建普通 Issue，粘贴下方模板。
 4. 标题写清版本和现象，例如：`[Bug] 应用宝抖音 41.7.0：启用 Doula 后首页启动闪退`。
@@ -80,7 +82,9 @@ Doula 包名为 `io.github.jhihhe.doula`。4.2 仅支持应用宝渠道的抖音
 6. 在正文编辑区通过附件按钮或“粘贴、拖放或点击添加文件”选择刚才保存的日志。手机通常会弹出文件选择器。等待上传完成，检查正文是否出现附件链接，再添加截图或录屏。
 7. 检查隐私信息后提交，保存 Issue 链接。维护者提问或要求补测试时，在同一个帖子里回复。
 
-**附件选择后可能立即上传，请在选择文件之前检查隐私信息。** 某个格式无法附加时，文本日志可保存为 `.txt`，或压缩为 `.zip`。附件操作参考 [GitHub 官方说明](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files)。
+**附件选择后可能立即上传，请在选择文件之前检查隐私信息。** 某个格式无法附加时，文本日志可保存为 `.txt`，或压缩为 `.zip`。
+
+<a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files"><img src="assets/actions/files.svg" alt="GitHub 官方附件说明"></a>
 
 ## 不同问题的补充材料
 
@@ -94,7 +98,7 @@ Doula 包名为 `io.github.jhihhe.doula`。4.2 仅支持应用宝渠道的抖音
 
 下面是冲突排查、电脑补充日志和可复制的反馈模板。
 
-反馈入口：https://github.com/jhihhe/Doula-Douyin-LSPosed/issues
+<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/issues"><img src="assets/actions/issues.svg" alt="Doula 问题反馈页面"></a>
 
 不会导出日志也可以先反馈。请提供版本、复现步骤和截图，维护者再判断是否需要补日志。
 

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="181" height="44" viewBox="0 0 181 44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<title>GitHub 附件说明</title>
+<defs><linearGradient id="bg" x2="1" y2=".72"><stop stop-color="#243A53"/><stop offset="1" stop-color="#131E37"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="178" height="41" rx="12" fill="url(#bg)" stroke="#446F8F"/>
+<g transform="translate(14 12.0) scale(0.8333)"><path d="M20 12l-8 8A6 6 0 1 1 3.5 11.5l9-9a4 4 0 1 1 5.7 5.7l-9 9a2 2 0 1 1-2.8-2.8l8-8" fill="none" stroke="#83D6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="102.0" y="27.2" fill="#F6F9FF" font-size="15" font-weight="650" text-anchor="middle" >GitHub 附件说明</text>
+</svg>

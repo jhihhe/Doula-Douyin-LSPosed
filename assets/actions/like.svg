@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="36" viewBox="0 0 135 36" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<title>低赞规则参考</title>
+<defs><linearGradient id="bg" x2="1" y2=".72"><stop stop-color="#243A53"/><stop offset="1" stop-color="#131E37"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="132" height="33" rx="9" fill="url(#bg)" stroke="#446F8F"/>
+<g transform="translate(9 10.5) scale(0.6250)"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5" fill="none" stroke="#83D6FF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="76.5" y="22.6" fill="#F6F9FF" font-size="13" font-weight="650" text-anchor="middle" >低赞规则参考</text>
+</svg>

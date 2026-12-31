@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="44" viewBox="0 0 133 44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<title>提交问题</title>
+<defs><linearGradient id="bg" x2="1" y2=".72"><stop stop-color="#99EDDA"/><stop offset="1" stop-color="#73E7CC"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="130" height="41" rx="12" fill="url(#bg)" stroke="#BBF1E8"/>
+<g transform="translate(14 12.0) scale(0.8333)"><path d="M12 2a10 10 0 1 0 .01 0M7 12h10m-5-5v10" fill="none" stroke="#0B1630" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="78.0" y="27.2" fill="#0B1630" font-size="15" font-weight="650" text-anchor="middle" >提交问题</text>
+</svg>

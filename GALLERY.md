@@ -1,6 +1,9 @@
 # Doula 4.2 · 夜间黑色
 
-[返回首页](README.md)　·　[浏览完整功能](FEATURES.md)
+<p>
+<a href="README.md"><img src="assets/actions/back.svg" alt="返回首页"></a>
+<a href="FEATURES.md"><img src="assets/actions/functions.svg" alt="浏览完整功能"></a>
+</p>
 
 在 OPPO 上使用应用宝渠道抖音 41.7.0（410701）实拍。图中将菜单和卡片分层展示，实际操作时卡片位于菜单内。点击查看大图。
 
