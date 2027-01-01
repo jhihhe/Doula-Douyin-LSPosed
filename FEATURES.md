@@ -1,4 +1,4 @@
-# Doula 4.2.2 功能索引
+# Doula 4.2.3 功能索引
 
 **13 类 · 130 个条目**　点击图卡直达分类。带金色 **Pro** 标记的功能需要授权，点击标记可查看说明。
 
@@ -32,7 +32,7 @@
 - **提醒与定时**　`定时退出` `长视频时长提醒`
 - **自动规则**　`智能播放规则`&nbsp;<a href="README.md#doula-pro"><img src="assets/actions/pro.svg" alt="Pro" align="middle"></a>
 
-<a href="GALLERY.md#02连播还是暂停自己选"><img src="assets/actions/screen.svg" alt="播放控制实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#02连播还是暂停自己选"><img src="assets/actions/screen.svg" alt="播放控制实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/02.svg" width="28" alt="">　02　播放进度
 
@@ -41,7 +41,7 @@
 - **时间标签**　`进度条时间显示`
 - **外观与位置**　`播放时间颜色` `播放时间字号` `播放时间纵向位置`
 
-<a href="GALLERY.md#06时间标签放得刚好"><img src="assets/actions/screen.svg" alt="播放进度实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#06时间标签放得刚好"><img src="assets/actions/screen.svg" alt="播放进度实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/03.svg" width="28" alt="">　03　视频画面与信息
 
@@ -52,7 +52,7 @@
 - **文字样式**　`发布时间颜色` `发布地颜色` `发布信息字号` `彩虹文字`&nbsp;<a href="README.md#doula-pro"><img src="assets/actions/pro.svg" alt="Pro" align="middle"></a>
 - **搜索与合集**　`隐藏相关搜索并调整布局` `相关搜索与合集条背景透明`
 
-<a href="GALLERY.md#05把画面留给视频"><img src="assets/actions/screen.svg" alt="视频画面与信息实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#05把画面留给视频"><img src="assets/actions/screen.svg" alt="视频画面与信息实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/04.svg" width="28" alt="">　04　评论区
 
@@ -62,7 +62,7 @@
 - **日期与时间**　`显示具体评论时间` `自定义评论日期格式`
 - **设置入口**　`评论区快捷设置`
 
-<a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/05.svg" width="28" alt="">　05　直播与礼物
 
@@ -76,7 +76,7 @@
 - **榜单与播报**　`本机观众榜与贡献同步` `入场横幅与大礼播报` `重放入场横幅`
 - **诊断**　`礼物诊断日志管理（复制、分享、导出、清空）`
 
-<a href="GALLERY.md#08礼物特效先在本机看"><img src="assets/actions/screen.svg" alt="直播与礼物实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#08礼物特效先在本机看"><img src="assets/actions/screen.svg" alt="直播与礼物实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/06.svg" width="28" alt="">　06　首页与导航
 
@@ -88,7 +88,7 @@
 - **导航与状态栏**　`底部导航高度` `系统导航栏透明` `隐藏系统导航栏` `隐藏状态栏` `个人主页隐藏底部导航`
 - **刷新**　`首页刷新确认`
 
-<a href="GALLERY.md#07首页只留常用入口"><img src="assets/actions/screen.svg" alt="首页与导航实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#07首页只留常用入口"><img src="assets/actions/screen.svg" alt="首页与导航实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/07.svg" width="28" alt="">　07　侧栏
 
@@ -98,7 +98,7 @@
 - **快捷操作**　`连播快捷按钮显隐` `侧栏不喜欢按钮与确认`
 - **悬浮倍速**　`悬浮倍速按钮与拖动` `位置锁定（悬浮倍速）`
 
-<a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/08.svg" width="28" alt="">　08　内容过滤
 
@@ -109,7 +109,7 @@
 - **规则验证**　`文案试匹配（免费）`
 - **高级过滤**　`组合条件与作者白名单`&nbsp;<a href="README.md#doula-pro"><img src="assets/actions/pro.svg" alt="Pro" align="middle"></a>
 
-<a href="GALLERY.md#03让推荐页更合心意"><img src="assets/actions/screen.svg" alt="内容过滤实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#03让推荐页更合心意"><img src="assets/actions/screen.svg" alt="内容过滤实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/09.svg" width="28" alt="">　09　手势操作
 
@@ -118,7 +118,7 @@
 - **分区设置**　`四区域双击动作` `四区域长按动作`
 - **快捷动作**　`双击下载` `关注确认` `长按复制简介`
 
-<a href="GALLERY.md#04四个区域四套手势"><img src="assets/actions/screen.svg" alt="手势操作实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#04四个区域四套手势"><img src="assets/actions/screen.svg" alt="手势操作实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/10.svg" width="28" alt="">　10　消息与隐私
 
@@ -130,7 +130,7 @@
 - **来电与存档**　`语音与视频来电静音` `阅后消息存档` `存档管理`
 - **聊天互动**　`自动续火花` `骰子点数选择` `猜拳手势选择`
 
-<a href="GALLERY.md#09谁能看到已读由你选"><img src="assets/actions/screen.svg" alt="消息与隐私实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#09谁能看到已读由你选"><img src="assets/actions/screen.svg" alt="消息与隐私实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/11.svg" width="28" alt="">　11　更多设置
 
@@ -142,7 +142,7 @@
 - **服务与显示**　`GitHub 检查与下载更新` `交流群入口` `设置跑马灯开关`
 - **配置管理**　`多套配置方案`&nbsp;<a href="README.md#doula-pro"><img src="assets/actions/pro.svg" alt="Pro" align="middle"></a> `配置备份与迁移`&nbsp;<a href="README.md#doula-pro"><img src="assets/actions/pro.svg" alt="Pro" align="middle"></a>
 
-<a href="GALLERY.md#10一套配置一个场景"><img src="assets/actions/screen.svg" alt="更多设置实机图"></a> <a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="GALLERY.md#10一套配置一个场景"><img src="assets/actions/screen.svg" alt="更多设置实机图"></a> <a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/12.svg" width="28" alt="">　12　作品与媒体工具
 
@@ -153,7 +153,7 @@
 - **图文与实况**　`保存当前图文页` `选图保存` `长图查看与保存` `实况照片保存`
 - **评论与头像**　`评论图片保存` `评论实况与视频保存` `动态表情保存为 GIF` `头像保存`
 
-<a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
 
 ### <img src="assets/features/13.svg" width="28" alt="">　13　桌面与授权
 
@@ -162,4 +162,4 @@
 - **方案与激活**　`爱发电赞助与年费选择` `订单领码` `激活本机` `赠码转付费`
 - **授权与设备**　`同步授权与离线使用` `查看与解绑设备` `复制激活码`
 
-<a href="#doula-42-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>
+<a href="#doula-423-功能索引"><img src="assets/actions/jump.svg" alt="返回目录"></a>

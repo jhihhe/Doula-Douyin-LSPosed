@@ -1,5 +1,9 @@
 # Doula 更新日志
 
+## 4.2.3　·　2027 年 1 月 2 日
+
+切换短剧集数或回滑时，上一集的头像、按钮和文字不再残留。无需开通 Pro 或开启全屏沉浸。
+
 ## 4.2.2
 
 修复了一些问题
@@ -69,7 +73,7 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 在同一台 OPPO 上模拟轻点，每次按住 90 毫秒、向下移动 4 像素。4.0 的 11 个分类均未打开，4.1 的 11 个分类均一次打开。原地轻点同样全部通过。
 
 <p>
-<a href="RELEASE-4.2.2.md"><img src="assets/actions/latest.svg" alt="当前下载与升级说明"></a>
+<a href="RELEASE-4.2.3.md"><img src="assets/actions/latest.svg" alt="当前下载与升级说明"></a>
 <a href="GALLERY.md"><img src="assets/actions/gallery.svg" alt="界面图鉴"></a>
 <a href="NOTICES.md"><img src="assets/actions/open-source.svg" alt="开源组件"></a>
 </p>
@@ -86,7 +90,7 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 - 正式包精简原生库符号、处理第一方代码混淆，并随包提供中英文使用限制声明。
 
 <p>
-<a href="RELEASE-4.2.2.md"><img src="assets/actions/latest.svg" alt="当前下载与升级说明"></a>
+<a href="RELEASE-4.2.3.md"><img src="assets/actions/latest.svg" alt="当前下载与升级说明"></a>
 <a href="GALLERY.md"><img src="assets/actions/gallery.svg" alt="界面图鉴"></a>
 <a href="NOTICES.md"><img src="assets/actions/open-source.svg" alt="开源组件"></a>
 </p>
