@@ -1,16 +1,18 @@
-<p align="center"><a href="GALLERY.md"><img src="assets/ui/hero.jpg" width="100%" alt="Doula 4.2.1 · 深色景深菜单与内容过滤"></a></p>
+<p align="center"><a href="GALLERY.md"><img src="assets/ui/hero.jpg" width="100%" alt="Doula 4.2.2 · 深色景深菜单与内容过滤"></a></p>
 
-<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123201-4.2.1/Doula-4.2.1.apk"><img alt="下载 APK" src="assets/badges/down.svg" height="30"></a> <a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123201-4.2.1/Doula-4.2.1.zip"><img alt="下载 ZIP" src="assets/badges/zip.svg" height="30"></a> <a href="https://t.me/Doula_LSPosed/4"><img alt="Telegram" src="assets/badges/tg.svg" height="30"></a></p>
-<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/latest"><img alt="Stable  4.2.1" src="assets/badges/release.svg" height="30"></a> <a href="#安装与升级"><img alt="应用宝  410701" src="assets/badges/douyin.svg" height="30"></a> <a href="#安装与升级"><img alt="Android 13+" src="assets/badges/android.svg" height="30"></a> <a href="#安装与升级"><img alt="ARM64" src="assets/badges/chip.svg" height="30"></a> <a href="#安装与升级"><img alt="API 102" src="assets/badges/layers.svg" height="30"></a></p>
+<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123203-4.2.2/Doula-4.2.2.apk"><img alt="下载 APK" src="assets/badges/down.svg" height="30"></a> <a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123203-4.2.2/Doula-4.2.2.zip"><img alt="下载 ZIP" src="assets/badges/zip.svg" height="30"></a> <a href="https://t.me/Doula_LSPosed/4"><img alt="Telegram" src="assets/badges/tg.svg" height="30"></a></p>
+<p align="center"><a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/latest"><img alt="Stable  4.2.2" src="assets/badges/release.svg" height="30"></a> <a href="#安装与升级"><img alt="应用宝  410701" src="assets/badges/douyin.svg" height="30"></a> <a href="#安装与升级"><img alt="Android 13+" src="assets/badges/android.svg" height="30"></a> <a href="#安装与升级"><img alt="ARM64" src="assets/badges/chip.svg" height="30"></a> <a href="#安装与升级"><img alt="API 102" src="assets/badges/layers.svg" height="30"></a></p>
 <p align="center"><a href="#rust-核心"><img alt="Rust core" src="assets/badges/rust.svg" height="30"></a> <a href="SHA256SUMS"><img alt="SHA-256" src="assets/badges/shield.svg" height="30"></a> <a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/issues"><img alt="反馈问题" src="assets/badges/help.svg" height="30"></a> <a href="https://github.com/jhihhe"><img alt="@Jhihhe" src="assets/badges/person.svg" height="30"></a></p>
 
-# Doula 4.2.1 · Rust 核心与景深菜单
+# Doula 4.2.2 · Rust 核心与景深菜单
 
 **仅支持应用宝渠道的抖音 41.7.0（410701）。** 其他渠道即使版本号相同，也不在支持范围内。
 
-4.2.1 修复了切换视频时文案突然上跳、直播返回后底栏错位和部分未读消息撤回后无法查看的问题。在 Doula 设置首页即可开通 Pro、领取激活码或管理设备。 [详细更新日志](CHANGELOG.md)
+修复了一些问题　[详细更新日志](CHANGELOG.md)
 
 Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播放和内容过滤计算。
+
+全屏沉浸保留完整画面，液态玻璃菜单跟随手势切换。支持本地礼物预览、无水印保存、消息防撤回和自动续火花。礼物效果仅自己可见，不会实际送出。
 
 长按视频进入「Doula 设置」，轻点 11 张分类卡片中的任意一张即可调整选项。按住时高光跟随指尖，切换手势标签时滑块跟着移动。收起搜索后，继续从原来的位置浏览。
 
@@ -26,15 +28,15 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 ## 版本与下载
 
 <p>
-<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123201-4.2.1/Doula-4.2.1.apk"><img src="assets/actions/apk.svg" alt="下载 APK"></a>
-<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123201-4.2.1/Doula-4.2.1.zip"><img src="assets/actions/zip.svg" alt="ZIP 备用下载"></a>
+<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123203-4.2.2/Doula-4.2.2.apk"><img src="assets/actions/apk.svg" alt="下载 APK"></a>
+<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/download/2026123203-4.2.2/Doula-4.2.2.zip"><img src="assets/actions/zip.svg" alt="ZIP 备用下载"></a>
 <a href="SHA256SUMS"><img src="assets/actions/sha256.svg" alt="校验值"></a>
-<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/tag/2026123201-4.2.1"><img src="assets/actions/release.svg" alt="发行说明"></a>
+<a href="https://github.com/jhihhe/Doula-Douyin-LSPosed/releases/tag/2026123203-4.2.2"><img src="assets/actions/release.svg" alt="发行说明"></a>
 <a href="https://t.me/Doula_LSPosed/4"><img src="assets/actions/telegram-download.svg" alt="Telegram 下载话题"></a>
 <a href="CHANGELOG.md"><img src="assets/actions/changes.svg" alt="查看详细更新日志"></a>
 </p>
 
-正式版 `4.2.1`　·　版本码 `2026123201`　·　Android 13 及以上　·　ARM64　·　LSPosed API 102
+正式版 `4.2.2`　·　版本码 `2026123203`　·　Android 13 及以上　·　ARM64　·　LSPosed API 102
 
 ## 夜间黑色
 
@@ -54,7 +56,7 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 
 ## Rust 核心
 
-**处理四区手势配置，预计能省下约八成时间。** 4.2.1 用 Rust 直接生成四个区域的手势配置。界面层也做了优化，查找弹窗时会跳过没有资源编号的控件。
+**处理四区手势配置，预计能省下约八成时间。** 4.2.2 用 Rust 直接生成四个区域的手势配置。界面层也做了优化，查找弹窗时会跳过没有资源编号的控件。
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/doula-4-estimate-mobile.png">
@@ -65,7 +67,7 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 
 ## 完整功能
 
-**13 类 · 128 个条目**　点击图卡直达分类。带金色 **Pro** 标记的功能需要授权，点击标记可查看说明。
+**13 类 · 130 个条目**　点击图卡直达分类。带金色 **Pro** 标记的功能需要授权，点击标记可查看说明。
 
 前 11 类与「Doula 设置」同序。第 12 类在作品页使用，第 13 类在桌面 Doula 中管理。
 
@@ -224,7 +226,7 @@ Doula 的 Rust 核心负责 GIF 帧编码、媒体格式识别，以及部分播
 
 抖音侧栏打开「Doula 设置」，点击搜索框下的「开通 Pro」。也可在桌面 Doula 首页打开授权页。
 
-Doula Pro **¥39.99/年**，高级赞助 **¥199.99/年**。两档均含 Pro，支持两台设备。自愿赞助不含 Pro。在爱发电选 1 年并保留预填留言。付款后查看爱发电私信，10 分钟后仍未收到可在原机点「订单领码」。[开通与续费说明](#doula-pro)
+Doula Pro **¥39.99/年**，高级赞助 **¥199.99/年**。两档均含 Pro，支持两台设备。自愿赞助不含 Pro。付款后查看爱发电私信，按下方说明激活或续费。[开通与续费说明](#doula-pro)
 
 - **方案与激活**　`爱发电赞助与年费选择` `订单领码` `激活本机` `赠码转付费`
 - **授权与设备**　`同步授权与离线使用` `查看与解绑设备` `复制激活码`
@@ -243,8 +245,10 @@ Doula Pro **¥39.99/年**，高级赞助 **¥199.99/年**。两档均含 Pro，�
 普通播放、媒体保存、普通文字配色、文案试匹配与本地礼物预览等基础功能免费。Pro 提供全屏沉浸、彩虹文字、智能播放规则、高级内容过滤、多套配置和配置备份与迁移。
 
 - 从抖音「Doula 设置 → 开通 Pro」或桌面 Doula 选择方案。Pro 为 ¥39.99／年，支持两台设备。高级赞助为 ¥199.99／年。**自愿赞助不含 Pro 权益。**
-- 在爱发电核对方案，选择 **1 年**，保留自动填写的留言。付款后查看爱发电私信，复制激活码到「激活与设备」。10 分钟后仍未收到，可在原机点「订单领码」。
-- 同账号同档续费后点「同步授权」，原码继续有效。赠码用户可直接「激活付费码」。换档单独计时。请妥善保管激活码，勿公开订单号、核单留言、设备标识或聊天记录。
+- 付款前核对档位和金额。若打开赞助页，选择 **1 年**并保留自动填写的留言。若打开电铺，购买对应年度商品一份。付款后查看爱发电私信。首次激活时，把激活码粘贴到「激活与设备」，点「激活本机」。
+- 10 分钟后仍未收到私信，保留预填留言的赞助订单可在原机点「订单领码」。电铺订单请用付款账号私信创作者并提供订单号，无需重复购买。
+- 同一爱发电账号两档共用 Pro 到期日。有效期内买任一档顺延一年，已过期则从本次核单入账起算。同档沿用原码，跨档各有独立激活码，每码最多绑定两台设备。原绑定保留，已激活的设备点「同步授权」即可。换账号购买单独计时。
+- 赠码用户可点「激活付费码」。旧版没有此按钮时，请先在绑定设备列表中解绑本机赠码。请妥善保管激活码，勿公开订单号、核单留言、设备标识或聊天记录。
 
 ## 反馈与来源
 
